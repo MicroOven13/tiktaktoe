@@ -29,6 +29,7 @@ function kattintas(event){
         }     
         lepes++;
 
+        //ezek IS segitseggel vannak, nem volt mas otletem hogy lehetett volna ellenorizni, prbaltam lista rendezessel de nem jo
         let nyertes = ellenorizNyertest()
         if (nyertes) {
             vege = true
@@ -55,7 +56,7 @@ function ellenorizNyertest() {
     for (let kombinacio of nyeroKombinaciok) {
         let [a, b, c] = kombinacio
         if (lista[a] !== "_" && lista[a] == lista[b] && lista[a] == lista[c]) {
-            return lista[a] //ez segitseggel van megprobaltam 3 modszert semelyik nem volt jo
+            return lista[a] //ez segitseggel van megprobaltam 2 modszert semelyik nem volt jo
         }
     }
     return null
