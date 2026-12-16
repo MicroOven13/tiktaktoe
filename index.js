@@ -67,6 +67,7 @@ gomb.addEventListener("click", ujJatek)
 function ujJatek(){
     lepes = 1;
     jatekos = "X"
+    vege = false
     for (let i = 0; i < mezok.length; i++) {
         mezok[i].textContent = ""
         lista[i] = "_"
